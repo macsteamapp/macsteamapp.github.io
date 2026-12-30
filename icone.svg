@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f86c9"/><stop offset="0.55" stop-color="#1b3f6b"/><stop offset="1" stop-color="#101b30"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f9"/><stop offset="1" stop-color="#a9b2bf"/></linearGradient>
+    <linearGradient id="tela" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16243d"/><stop offset="1" stop-color="#0a1120"/></linearGradient>
+    <linearGradient id="vapor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="186" fill="url(#fundo)"/>
+  <g fill="none" stroke="url(#vapor)" stroke-width="40" stroke-linecap="round">
+    <path d="M392 372 C340 322 444 276 392 206"/>
+    <path d="M512 372 C452 312 572 256 512 170"/>
+    <path d="M632 372 C580 322 684 276 632 206"/>
+  </g>
+  <rect x="262" y="412" width="500" height="324" rx="30" fill="url(#metal)"/>
+  <rect x="282" y="432" width="460" height="288" rx="14" fill="url(#tela)"/>
+  <path d="M422 500 h180 c52 0 78 60 84 122 c5 50 -42 62 -70 28 l-24 -30 h-160 l-24 30 c-28 34 -75 22 -70 -28 c6 -62 32 -122 84 -122z" fill="#eaf4ff"/>
+  <path d="M428 536 h24 v22 h22 v24 h-22 v22 h-24 v-22 h-22 v-24 h22z" fill="#1b3f6b"/>
+  <circle cx="574" cy="586" r="15" fill="#1b3f6b"/><circle cx="608" cy="554" r="15" fill="#2f86c9"/>
+  <path d="M182 736 h660 v18 c0 26 -20 42 -46 42 h-568 c-26 0 -46 -16 -46 -42z" fill="url(#metal)"/>
+  <path d="M440 736 h144 c0 14 -8 20 -20 20 h-104 c-12 0 -20 -6 -20 -20z" fill="#8b95a5"/>
+</svg>

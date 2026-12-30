@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MacSteam: jogos de Windows da Steam no seu Mac</title>
+<meta name="description" content="App grátis que instala a Steam de Windows em Macs com chip Apple (M1 ou mais novo). Código aberto, sem máquina virtual e sem limite de tempo.">
+<meta name="theme-color" content="#f5f5f7">
+<link rel="canonical" href="https://macsteamapp.github.io/">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone-180.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="MacSteam: jogos de Windows da Steam no seu Mac">
+<meta property="og:description" content="App grátis e de código aberto para Macs com chip Apple.">
+<meta property="og:url" content="https://macsteamapp.github.io/">
+<meta property="og:image" content="https://macsteamapp.github.io/capa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="largura">
+    <a class="marca" href="#"><img src="icone.svg" alt="" width="30" height="30">MacSteam</a>
+    <nav aria-label="Principal">
+      <a href="#instalar">Instalar</a>
+      <a href="#compativel">Compatibilidade</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#apoiar">Apoiar</a>
+      <a href="https://github.com/macsteamapp/MacSteam">GitHub</a>
+      <a class="botao pequeno" data-baixar href="https://github.com/macsteamapp/MacSteam/releases/latest/download/MacSteam.dmg">Baixar</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="abertura largura">
+    <h1>Jogos de Windows da&nbsp;Steam, no&nbsp;seu&nbsp;Mac.</h1>
+    <p class="intro">O MacSteam instala a Steam de Windows em Macs com chip Apple. É grátis, tem código aberto e não usa máquina virtual.</p>
+    <div class="acoes">
+      <a class="botao" data-baixar href="https://github.com/macsteamapp/MacSteam/releases/latest/download/MacSteam.dmg">Baixar para Mac</a>
+      <a class="botao vazado" href="#compativel">Ver se roda no meu Mac</a>
+    </div>
+    <p class="miudo">macOS 14.6 ou mais novo, chip M1 ou mais novo. 1 MB para baixar e 10 GB livres para instalar.</p>
+
+    <div class="palco">
+      <svg class="vapor" viewBox="0 0 600 240" aria-hidden="true">
+        <defs><linearGradient id="some" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".45" stop-color="#cfe6fb" stop-opacity=".55"/><stop offset="1" stop-color="#fff"/></linearGradient></defs>
+        <g fill="none" stroke="url(#some)" stroke-linecap="round">
+          <path d="M160 236 C90 180 225 130 150 70 C120 45 130 20 145 4"/>
+          <path d="M300 236 C225 175 375 120 300 60 C272 36 285 16 300 2"/>
+          <path d="M440 236 C370 180 505 130 440 70 C412 45 440 20 455 4"/>
+        </g>
+      </svg>
+      <div class="macbook">
+        <div class="tela">
+          <div class="janela" role="img" aria-label="Demonstração: o MacSteam baixa, monta e abre a Steam mostrando uma barra de progresso.">
+            <div class="barra-titulo"><i></i><i></i><i></i><span>MacSteam</span></div>
+            <div class="corpo">
+              <img src="icone.svg" alt="" width="60" height="60">
+              <div>
+                <strong id="passo">Pronto!</strong>
+                <span id="detalhe">A Steam abriu. Entre na sua conta e instale os jogos.</span>
+                <div class="progresso"><div id="barra"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="base"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="largura" id="instalar">
+    <div class="cabeca">
+      <h2>Instale em minutos. <span>Pelo app ou pelo Terminal.</span></h2>
+      <div class="abas" role="tablist" aria-label="Forma de instalar">
+        <button role="tab" id="aba-app" aria-controls="pelo-app" aria-selected="true">App</button>
+        <button role="tab" id="aba-terminal" aria-controls="pelo-terminal" aria-selected="false" tabindex="-1">Terminal</button>
+      </div>
+    </div>
+
+    <div role="tabpanel" id="pelo-app" aria-labelledby="aba-app">
+      <ol class="passos">
+        <li>
+          <h3>1. Baixe e arraste</h3>
+          <p>Abra o <a data-baixar href="https://github.com/macsteamapp/MacSteam/releases/latest/download/MacSteam.dmg">MacSteam.dmg</a> e arraste o app para Aplicativos.</p>
+          <div class="cena arrastar" aria-hidden="true">
+            <img src="icone.svg" alt="" width="92" height="92">
+            <svg width="44" height="20" viewBox="0 0 44 20" fill="none" stroke="#86868b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10h38M32 2l8 8-8 8"/></svg>
+            <svg width="84" height="70" viewBox="0 0 84 70"><path d="M4 12a8 8 0 0 1 8-8h18l8 8h34a8 8 0 0 1 8 8v38a8 8 0 0 1-8 8H12a8 8 0 0 1-8-8z" fill="#4fa3e0"/><path d="M4 24h76v34a8 8 0 0 1-8 8H12a8 8 0 0 1-8-8z" fill="#7cc0f0"/></svg>
+          </div>
+        </li>
+        <li>
+          <h3>2. Libere na primeira vez</h3>
+          <p>O Mac bloqueia o app porque ele não é registrado na Apple (o registro é pago). Feche o aviso, abra <b>Ajustes do Sistema</b>, entre em <b>Privacidade e Segurança</b>, role até o fim e clique em <b>Abrir Mesmo Assim</b>.</p>
+          <div class="cena" aria-hidden="true">
+            <div class="ajuste"><b>Segurança</b><span>“MacSteam” foi bloqueado para proteger o Mac.</span><em>Abrir Mesmo Assim</em></div>
+          </div>
+        </li>
+        <li>
+          <h3>3. Clique em Instalar</h3>
+          <p>A barra mostra cada etapa. No fim, a Steam abre na tela de login. Depois disso, é só abrir o MacSteam para jogar.</p>
+          <div class="cena" aria-hidden="true">
+            <div class="ajuste"><b>MacSteam</b><span>Vou baixar e montar a Steam de Windows neste Mac.</span><div><em class="neutro">Cancelar</em><em>Instalar</em></div></div>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <div class="bloco" role="tabpanel" id="pelo-terminal" aria-labelledby="aba-terminal" hidden>
+        <p>Cole esta linha no Terminal. Por aqui o Mac não mostra o bloqueio.</p>
+        <div class="comando">
+          <code id="linha">/bin/bash -c "$(curl -fsSL https://github.com/macsteamapp/MacSteam/releases/latest/download/instalar.sh)"</code>
+          <button id="copiar" type="button">Copiar</button>
+        </div>
+        <p>O comando roda um script no seu Mac. Se quiser, <a href="https://github.com/macsteamapp/MacSteam/blob/main/instalar.sh">leia o código</a> antes. Para abrir a Steam depois, procure por <b>Steam Windows</b> no Spotlight.</p>
+    </div>
+  </section>
+
+  <section class="largura" id="compativel">
+    <h2>Roda no meu Mac? <span>Escolha o chip e a versão.</span></h2>
+    <div class="bloco seletor">
+      <div>
+      <fieldset>
+        <legend>Chip</legend>
+        <label><input type="radio" name="chip" value="apple" checked><span>Apple (M1 ou mais novo)</span></label>
+        <label><input type="radio" name="chip" value="intel"><span>Intel</span></label>
+      </fieldset>
+      <fieldset>
+        <legend>macOS</legend>
+        <label><input type="radio" name="macos" value="27" checked><span>27</span></label>
+        <label><input type="radio" name="macos" value="26"><span>26</span></label>
+        <label><input type="radio" name="macos" value="15"><span>15</span></label>
+        <label><input type="radio" name="macos" value="14"><span>14.6 ou 14.7</span></label>
+        <label><input type="radio" name="macos" value="13"><span>Mais antigo</span></label>
+      </fieldset>
+        <p class="miudo">Os dois aparecem no menu Apple, em <b>Sobre Este Mac</b>.</p>
+      </div>
+      <div class="resposta" id="resposta" aria-live="polite" data-tom="sim">
+        <h3>Sim, roda.</h3>
+        <p>Testado em um M5 Max com macOS 27, com o Marvel Rivals online.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="largura" id="jogos">
+    <h2>Jogos testados. <span>Só o que alguém jogou de verdade.</span></h2>
+    <div class="bloco escuro jogo">
+      <div>
+        <h3>Marvel Rivals</h3>
+        <p>Abre, entra na conta e joga online.</p>
+        <p class="miudo">M5 Max, macOS 27.2, dezembro de 2026</p>
+      </div>
+      <div>
+        <iframe src="https://store.steampowered.com/widget/2767030/?l=brazilian" title="Marvel Rivals na loja da Steam" height="190" loading="lazy" referrerpolicy="no-referrer"></iframe>
+        <p class="miudo">Instale pela Steam que o MacSteam abre, não pela Steam de Mac.</p>
+      </div>
+    </div>
+    <p class="outro">Testou outro jogo? <a href="https://github.com/macsteamapp/MacSteam/issues/new?title=Jogo%3A%20&amp;body=Jogo%3A%20%0AModelo%20do%20Mac%3A%20%0AVers%C3%A3o%20do%20macOS%3A%20%0AO%20que%20aconteceu%3A%20">Conte o resultado</a>, funcionando ou não.</p>
+    <div class="bloco ban">
+      <h3>Jogo online pode dar ban</h3>
+      <div>
+        <p>Jogos com anti-cheat podem não abrir ou punir a sua conta. No começo de 2025, a NetEase baniu por engano jogadores de Marvel Rivals no Mac e no Linux, e <a href="https://appleinsider.com/articles/25/01/04/netease-reverses-bans-on-macos-linux-players-of-marvel-rivals">depois voltou atrás</a>.</p>
+        <p>O MacSteam não burla anti-cheat. Se a conta é importante para você, pense nisso antes de entrar em uma partida.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="largura" id="duvidas">
+    <h2>Dúvidas. <span>As mais comuns.</span></h2>
+    <div class="perguntas">
+      <details><summary>É grátis mesmo?</summary><p>Sim. O MacSteam é gratuito, tem código aberto e não tem limite de tempo. Você paga só pelos jogos, na Steam.</p></details>
+      <details><summary>Como funciona?</summary><p>O app baixa o <a href="https://github.com/Sikarugir-App/Sikarugir">Sikarugir</a>, que roda programas de Windows com o Wine e usa o D3DMetal, da Apple, para os gráficos. Depois instala a Steam oficial, da Valve.</p></details>
+      <details><summary>É seguro?</summary><p>O código é público e o app é montado pelo GitHub. O Wine só é usado se a assinatura do arquivo conferir, e o instalador não pede a senha do Mac. Mas os programas de Windows conseguem ler os arquivos do seu Mac, então instale só o que você confia. E não passe o app Steam Windows para ninguém: depois do login, ele guarda a sessão da sua conta.</p></details>
+      <details><summary>Vai funcionar para sempre?</summary><p>Não dá para garantir. Ele depende do Rosetta, que a Apple <a href="https://appleinsider.com/articles/25/06/10/macos-27-will-be-the-last-operating-system-to-fully-support-rosetta-2">mantém completo só até o macOS 27</a>. No macOS 28 pode parar.</p></details>
+      <details><summary>Já uso a Steam de Mac. Atrapalha?</summary><p>Não. São instalações separadas. Só evite baixar jogos nas duas ao mesmo tempo, porque elas dividem a sua internet.</p></details>
+      <details><summary>Como desinstalo?</summary><p>Apague o MacSteam e o app Steam Windows, que fica em <code>~/Applications/Sikarugir</code>. Os jogos ficam dentro dele e são apagados junto.</p></details>
+    </div>
+  </section>
+
+  <section class="largura" id="apoiar">
+    <h2>Apoie o projeto. <span>Se ele te ajudou.</span></h2>
+    <div class="bloco apoio">
+      <div>
+        <p>O MacSteam é grátis e vai continuar assim. Você pode doar qualquer valor a partir de R$ 1, por Pix ou cartão. A doação apoia o trabalho no projeto e não libera nada a mais no app.</p>
+        <a class="botao" href="https://livepix.gg/doomguy">Doar pelo LivePix</a>
+        <p class="miudo">A página de doação está no nome <b>doomguy</b>. Quem faz a parte mais difícil é o <a href="https://github.com/Sikarugir-App/Sikarugir">Sikarugir</a>: conheça o projeto também.</p>
+      </div>
+      <img src="apoio-qr.png" width="180" height="180" loading="lazy" alt="QR code que abre livepix.gg/doomguy">
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="largura">
+    <p>Projeto independente, sem vínculo com Apple, Valve, NetEase ou Sikarugir. © 2026 Valve Corporation. Steam e o logotipo Steam são marcas da Valve Corporation nos EUA e em outros países. Mac e macOS são marcas da Apple.</p>
+    <p><a href="https://github.com/macsteamapp/MacSteam">Código no GitHub</a> <a href="https://github.com/macsteamapp/MacSteam/issues">Relatar um problema</a></p>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
